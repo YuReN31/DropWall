@@ -22,6 +22,12 @@ Kotlin puro, sem bibliotecas externas. Android 7.0+ (API 24).
 
 Abra a pasta no Android Studio, espere o Sync e use **Build > Build APK(s)**.
 
+## Simulador (para celulares sem papel de parede animado)
+
+Alguns aparelhos (como Android Go) não têm o menu de papéis de parede animados.
+Nesses, use **Simular papel de parede**: o app mostra a foto em tela cheia com o
+mesmo efeito, mais relógio, data e ícones falsos (tela de bloqueio, tela inicial ou só a foto).
+
 ## Como usar
 
 1. Abra o DropWall e toque em **Escolher foto**.

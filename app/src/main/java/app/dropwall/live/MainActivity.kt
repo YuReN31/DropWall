@@ -23,6 +23,7 @@ class MainActivity : Activity() {
 
     private val reqPick = 1
     private lateinit var editBtn: Button
+    private lateinit var simBtn: Button
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -64,14 +65,22 @@ class MainActivity : Activity() {
 
         root.addView(title)
         root.addView(desc)
+        simBtn = Button(this).apply {
+            text = "Simular papel de parede"
+            setOnClickListener { startActivity(Intent(this@MainActivity, SimulatorActivity::class.java)) }
+        }
+
         root.addView(pickBtn)
+        root.addView(simBtn)
         root.addView(editBtn)
         setContentView(root)
     }
 
     override fun onResume() {
         super.onResume()
-        editBtn.visibility = if (Store.photoFile(this).exists()) View.VISIBLE else View.GONE
+        val has = if (Store.photoFile(this).exists()) View.VISIBLE else View.GONE
+        editBtn.visibility = has
+        simBtn.visibility = has
     }
 
     private fun pickPhoto() {

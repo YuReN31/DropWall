@@ -24,6 +24,10 @@
             android:name=".EditorActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".SimulatorActivity"
+            android:exported="false" />
+
         <service
             android:name=".DropWallService"
             android:exported="true"

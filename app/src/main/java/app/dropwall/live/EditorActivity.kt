@@ -92,8 +92,17 @@ class EditorActivity : Activity() {
         panel.addView(label("Firmeza (maior = balança menos tempo)"))
         panel.addView(seek(firmness) { firmness = it })
 
+        val sim = Button(this).apply {
+            text = "Simular papel de parede"
+            setOnClickListener {
+                save()
+                startActivity(Intent(this@EditorActivity, SimulatorActivity::class.java))
+            }
+        }
+        panel.addView(sim)
+
         val apply = Button(this).apply {
-            text = "Aplicar papel de parede"
+            text = "Aplicar papel de parede (se o celular suportar)"
             setOnClickListener { applyWallpaper() }
         }
         panel.addView(apply)
