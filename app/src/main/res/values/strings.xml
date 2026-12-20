@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DropWall</string>
+    <string name="app_desc">Papel de parede animado com profundidade 3D, parallax ao inclinar e balanço ao tocar.</string>
+</resources>
